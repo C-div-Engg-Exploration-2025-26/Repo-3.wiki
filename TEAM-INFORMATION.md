@@ -7,9 +7,9 @@
 |------|------|------|------|
 | 1 | Sinchan | 01FE25BCS212 | 301 |
 | 2 | Vachan | 01FE25BCS214 | 304 |
-| 3 | Tushar | 01FE25BCS316 | 306 |
-| 4 | Riya | 01FE25BCS322 | 311 |
-| 5 | Karthik | 01FE25BCS2537 | 368 |
+| 3 | Tushar | 01FE25BCS217 | 306 |
+| 4 | Riya | 01FE25BCS222 | 311 |
+| 5 | Karthik | 01FE25BCS258 | 368 |
 
 ---
 

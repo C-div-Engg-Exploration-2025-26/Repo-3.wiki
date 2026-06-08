@@ -19,7 +19,6 @@ This page contains the details of the project team members contributing to the r
 
 ---
 
-## Navigation
 
 # Navigation
 
